@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZETAR — We Automate. You Grow.</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; color: #1a1a1a; background: #fff; }
+
+  nav { padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+  .logo { font-size: 24px; font-weight: 700; color: #6200ea; letter-spacing: 2px; }
+  nav a { text-decoration: none; color: #1a1a1a; font-size: 14px; margin-left: 24px; }
+
+  .hero { text-align: center; padding: 100px 40px 80px; background: #fafafa; }
+  .hero h1 { font-size: 52px; font-weight: 700; color: #6200ea; line-height: 1.2; margin-bottom: 20px; }
+  .hero p { font-size: 18px; color: #555; max-width: 600px; margin: 0 auto 40px; line-height: 1.7; }
+  .btn { display: inline-block; background: #6200ea; color: #fff; padding: 16px 40px; border-radius: 8px; text-decoration: none; font-size: 16px; font-weight: 600; transition: background 0.2s; }
+  .btn:hover { background: #4a00b4; }
+
+  .services { padding: 80px 40px; text-align: center; }
+  .services h2 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+  .services .sub { font-size: 16px; color: #777; margin-bottom: 50px; }
+  .cards { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; max-width: 1000px; margin: 0 auto; }
+  .card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 32px 24px; flex: 1; min-width: 260px; max-width: 300px; text-align: left; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .card .icon { font-size: 32px; margin-bottom: 16px; }
+  .card h3 { font-size: 18px; font-weight: 700; color: #6200ea; margin-bottom: 12px; }
+  .card p { font-size: 14px; color: #666; line-height: 1.7; }
+
+  .how { padding: 80px 40px; background: #fafafa; text-align: center; }
+  .how h2 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+  .how .sub { font-size: 16px; color: #777; margin-bottom: 50px; }
+  .steps { display: flex; gap: 0; justify-content: center; flex-wrap: wrap; max-width: 900px; margin: 0 auto; align-items: center; }
+  .step { text-align: center; padding: 20px; flex: 1; min-width: 160px; }
+  .step .num { width: 48px; height: 48px; background: #6200ea; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; margin: 0 auto 12px; }
+  .step h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+  .step p { font-size: 13px; color: #777; }
+  .arrow { font-size: 24px; color: #6200ea; padding: 0 8px; }
+
+  .contact { padding: 80px 40px; text-align: center; }
+  .contact h2 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+  .contact .sub { font-size: 16px; color: #777; margin-bottom: 40px; }
+  form { max-width: 500px; margin: 0 auto; text-align: left; }
+  form input, form textarea { width: 100%; padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; font-size: 15px; margin-bottom: 16px; outline: none; font-family: Arial, sans-serif; }
+  form input:focus, form textarea:focus { border-color: #6200ea; }
+  form textarea { height: 120px; resize: vertical; }
+  form button { width: 100%; background: #6200ea; color: #fff; border: none; padding: 16px; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; transition: background 0.2s; }
+  form button:hover { background: #4a00b4; }
+
+  footer { text-align: center; padding: 32px 40px; border-top: 1px solid #eee; font-size: 13px; color: #999; }
+  footer span { color: #6200ea; font-weight: 700; }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 36px; }
+    nav { padding: 16px 20px; }
+    .hero, .services, .how, .contact { padding: 60px 20px; }
+    .arrow { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">ZETAR</div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>We Automate.<br>You Grow.</h1>
+  <p>ZETAR helps businesses capture more leads and save hours every week — fully automated, running 24/7 while you focus on what matters.</p>
+  <a href="#contact" class="btn">Get a Free Consultation →</a>
+</section>
+
+<section class="services" id="services">
+  <h2>What We Do</h2>
+  <p class="sub">Three powerful systems that work while you sleep</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>24/7 Lead Capture</h3>
+      <p>Every inquiry captured automatically, logged, and responded to instantly — day or night. Never miss a hot lead again.</p>
+    </div>
+    <div class="card">
+      <div class="icon">💬</div>
+      <h3>Smart Auto-Responses</h3>
+      <p>Personalized automatic replies sent to every client the moment they reach out. Every lead feels like a priority.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔔</div>
+      <h3>Real-Time Notifications</h3>
+      <p>Instant alerts on your phone the moment a new lead comes in. No more checking email all day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <h2>How It Works</h2>
+  <p class="sub">Simple. Automatic. Powerful.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="num">1</div>
+      <h4>Lead Reaches Out</h4>
+      <p>Via form, email or booking page</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <div class="num">2</div>
+      <h4>System Captures It</h4>
+      <p>Logged instantly, 24/7</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <div class="num">3</div>
+      <h4>Auto-Response Sent</h4>
+      <p>Professional reply in seconds</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <div class="num">4</div>
+      <h4>You Get Notified</h4>
+      <p>Instant alert on your phone</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Get Started Today</h2>
+  <p class="sub">Tell us about your business and we'll get back to you within 24 hours</p>
+  <form action="https://formsubmit.co/spaceatzetar@gmail.com" method="POST">
+    <input type="text" name="name" placeholder="Your Full Name" required>
+    <input type="email" name="email" placeholder="Your Email Address" required>
+    <input type="text" name="phone" placeholder="Your Phone Number (optional)">
+    <textarea name="message" placeholder="Tell us about your business and what you need help with..." required></textarea>
+    <input type="hidden" name="_subject" value="New Lead from ZETAR Website!">
+    <input type="hidden" name="_captcha" value="false">
+    <button type="submit">Send Message →</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 <span>ZETAR</span> — Business Automation. All rights reserved. | spaceatzetar@gmail.com</p>
+</footer>
+
+</body>
+</html>
